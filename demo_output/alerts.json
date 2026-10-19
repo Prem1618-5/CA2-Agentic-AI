@@ -1,0 +1,1001 @@
+[
+ {
+  "alert_id": "AL-1dfabc2a11b9",
+  "kind": "MAINTENANCE",
+  "zone_id": "PANEL-A",
+  "level": "YELLOW",
+  "created_at": "2026-10-14T06:00:00Z",
+  "updated_at": "2026-10-14T06:00:00Z",
+  "status": "DISPATCHED",
+  "message": "[MAINTENANCE] SET-A1 in PANEL-A is SUSPECT: 1 spike(s) removed - possible instrument fault. Actions: 1) Exclude spike readings from velocity calculations and keep them for review 2) Raise a maintenance ticket for the instrumentation technician 3) Inspect cabling, power supply, data logger and mounting of the instrument 4) Compare with neighbouring instruments before drawing any geotechnical conclusion",
+  "message_source": "template",
+  "actions": [
+   "Exclude spike readings from velocity calculations and keep them for review",
+   "Raise a maintenance ticket for the instrumentation technician",
+   "Inspect cabling, power supply, data logger and mounting of the instrument",
+   "Compare with neighbouring instruments before drawing any geotechnical conclusion"
+  ],
+  "citations": [
+   "SENSOR_FAULT_PROCEDURE \u00a7Spikes and Outliers"
+  ],
+  "recipients": [
+   "instrumentation_technician",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": null,
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": "SET-A1"
+ },
+ {
+  "alert_id": "AL-cadeb60c9f13",
+  "kind": "MAINTENANCE",
+  "zone_id": "PANEL-A",
+  "level": "YELLOW",
+  "created_at": "2026-10-16T03:00:00Z",
+  "updated_at": "2026-10-16T03:00:00Z",
+  "status": "DISPATCHED",
+  "message": "[MAINTENANCE] SET-A1 in PANEL-A is SUSPECT: 2 spike(s) removed - possible instrument fault. Actions: 1) Exclude spike readings from velocity calculations and keep them for review 2) Raise a maintenance ticket for the instrumentation technician 3) Inspect cabling, power supply, data logger and mounting of the instrument 4) Compare with neighbouring instruments before drawing any geotechnical conclusion",
+  "message_source": "template",
+  "actions": [
+   "Exclude spike readings from velocity calculations and keep them for review",
+   "Raise a maintenance ticket for the instrumentation technician",
+   "Inspect cabling, power supply, data logger and mounting of the instrument",
+   "Compare with neighbouring instruments before drawing any geotechnical conclusion"
+  ],
+  "citations": [
+   "SENSOR_FAULT_PROCEDURE \u00a7Spikes and Outliers"
+  ],
+  "recipients": [
+   "instrumentation_technician",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": null,
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": "SET-A1"
+ },
+ {
+  "alert_id": "AL-43cd9b91047b",
+  "kind": "MAINTENANCE",
+  "zone_id": "PANEL-A",
+  "level": "YELLOW",
+  "created_at": "2026-10-17T03:00:00Z",
+  "updated_at": "2026-10-17T03:00:00Z",
+  "status": "DISPATCHED",
+  "message": "[MAINTENANCE] SET-A1 in PANEL-A is SUSPECT: 2 spike(s) removed - possible instrument fault. Actions: 1) Exclude spike readings from velocity calculations and keep them for review 2) Raise a maintenance ticket for the instrumentation technician 3) Inspect cabling, power supply, data logger and mounting of the instrument 4) Compare with neighbouring instruments before drawing any geotechnical conclusion",
+  "message_source": "template",
+  "actions": [
+   "Exclude spike readings from velocity calculations and keep them for review",
+   "Raise a maintenance ticket for the instrumentation technician",
+   "Inspect cabling, power supply, data logger and mounting of the instrument",
+   "Compare with neighbouring instruments before drawing any geotechnical conclusion"
+  ],
+  "citations": [
+   "SENSOR_FAULT_PROCEDURE \u00a7Spikes and Outliers"
+  ],
+  "recipients": [
+   "instrumentation_technician",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": null,
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": "SET-A1"
+ },
+ {
+  "alert_id": "AL-aafc04079880",
+  "kind": "RISK",
+  "zone_id": "PANEL-B",
+  "level": "YELLOW",
+  "created_at": "2026-10-17T15:00:00Z",
+  "updated_at": "2026-10-18T07:00:00Z",
+  "status": "SUPERSEDED",
+  "message": "[YELLOW] PANEL-B (Panel B - depillaring district) subsidence early warning. Risk score 30/100, confidence 67%. Evidence: SET-B1 (settlement) 1.10 /day -> YELLOW; accelerating displacement at SET-B1. Exposed: none identified. Actions: 1) Notify the shift supervisor and the geotechnical engineer within 30 minutes 2) Increase monitoring frequency for the affected zone to every 15 minutes 3) Conduct a visual ground-control inspection of the zone for fresh cracks, steps or water seepage 4) Field-verify any single-sensor anomaly before escalating 5) Record observations in the subsidence monitoring register Ref: TARP_SUBSIDENCE \u00a7Level 1 Trigger - YELLOW (Watch). Acknowledge in the control-room console (alert AL-aafc04079880).",
+  "message_source": "template",
+  "actions": [
+   "Notify the shift supervisor and the geotechnical engineer within 30 minutes",
+   "Increase monitoring frequency for the affected zone to every 15 minutes",
+   "Conduct a visual ground-control inspection of the zone for fresh cracks, steps or water seepage",
+   "Field-verify any single-sensor anomaly before escalating",
+   "Record observations in the subsidence monitoring register"
+  ],
+  "citations": [
+   "TARP_SUBSIDENCE \u00a7Level 1 Trigger - YELLOW (Watch)"
+  ],
+  "recipients": [
+   "shift_supervisor",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": "RA-e6207a638e50",
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": null
+ },
+ {
+  "alert_id": "AL-3ab9de0ade41",
+  "kind": "RISK",
+  "zone_id": "PANEL-B",
+  "level": "ORANGE",
+  "created_at": "2026-10-18T07:00:00Z",
+  "updated_at": "2026-10-18T22:00:00Z",
+  "status": "SUPERSEDED",
+  "message": "[ORANGE] PANEL-B (Panel B - depillaring district) subsidence early warning. Risk score 60/100, confidence 100%. Evidence: SET-B1 (settlement) 1.35 /day -> YELLOW; SET-B2 (settlement) 1.04 /day -> YELLOW; MS-B1 (microseismic) 5.29 events/h -> YELLOW; multi-instrument corroboration (microseismic, settlement). Exposed: Coal rail siding (472 m). Actions: 1) Stop production activity and blasting in the affected zone and within 300 m of the hotspot 2) Restrict access: only essential, authorised personnel may enter the zone 3) Notify the mine manager and the safety officer immediately 4) Place the evacuation team on standby and verify muster point availability 5) Inform owners of exposed surface assets (rail siding, roads) of possible closure 6) Geotechnical engineer to review data every hour and reassess the risk Ref: TARP_SUBSIDENCE \u00a7Level 2 Trigger - ORANGE (Warning), GROUND_CONTROL_INSPECTION \u00a7Micro-seismic Activity. Acknowledge in the control-room console (alert AL-3ab9de0ade41).",
+  "message_source": "template",
+  "actions": [
+   "Stop production activity and blasting in the affected zone and within 300 m of the hotspot",
+   "Restrict access: only essential, authorised personnel may enter the zone",
+   "Notify the mine manager and the safety officer immediately",
+   "Place the evacuation team on standby and verify muster point availability",
+   "Inform owners of exposed surface assets (rail siding, roads) of possible closure",
+   "Geotechnical engineer to review data every hour and reassess the risk",
+   "Review the micro-seismic event catalogue for clustering near the panel",
+   "Correlate event rate increases with displacement and pore pressure trends",
+   "Suspend blasting when micro-seismic rate exceeds the Level 2 threshold"
+  ],
+  "citations": [
+   "TARP_SUBSIDENCE \u00a7Level 2 Trigger - ORANGE (Warning)",
+   "GROUND_CONTROL_INSPECTION \u00a7Micro-seismic Activity"
+  ],
+  "recipients": [
+   "shift_supervisor",
+   "geotech_engineer",
+   "mine_manager",
+   "safety_officer"
+  ],
+  "deliveries": [
+   {
+    "channel": "sms",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "safety_officer",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "safety_officer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "safety_officer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "voice",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "voice",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "voice",
+    "recipient": "mine_owner_agent",
+    "ok": true,
+    "attempts": 1,
+    "via": "voice",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mine_owner_agent",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mine_owner_agent",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "voice",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "voice",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   }
+  ],
+  "assessment_id": "RA-f3f9098ea1da",
+  "ack_deadline": "2026-10-18T09:30:00Z",
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 2,
+  "sensor_id": null
+ },
+ {
+  "alert_id": "AL-fdd6253e2e71",
+  "kind": "MAINTENANCE",
+  "zone_id": "HAUL-ROAD",
+  "level": "YELLOW",
+  "created_at": "2026-10-18T13:00:00Z",
+  "updated_at": "2026-10-18T13:00:00Z",
+  "status": "DISPATCHED",
+  "message": "[MAINTENANCE] SET-H1 in HAUL-ROAD is STALE: last reading 2026-10-18T09:00:00+00:00. Actions: 1) Raise a maintenance ticket within one hour of the instrument going stale 2) Check gateway connectivity, logger battery and telemetry link 3) If the instrument covers an ORANGE or RED zone, deploy manual survey readings (total station / levelling) until restored 4) Record the outage period in the monitoring register",
+  "message_source": "template",
+  "actions": [
+   "Raise a maintenance ticket within one hour of the instrument going stale",
+   "Check gateway connectivity, logger battery and telemetry link",
+   "If the instrument covers an ORANGE or RED zone, deploy manual survey readings (total station / levelling) until restored",
+   "Record the outage period in the monitoring register"
+  ],
+  "citations": [
+   "SENSOR_FAULT_PROCEDURE \u00a7Instrument Not Reporting"
+  ],
+  "recipients": [
+   "instrumentation_technician",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": null,
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": "SET-H1"
+ },
+ {
+  "alert_id": "AL-45416fdf38c6",
+  "kind": "MAINTENANCE",
+  "zone_id": "PANEL-A",
+  "level": "YELLOW",
+  "created_at": "2026-10-18T20:00:00Z",
+  "updated_at": "2026-10-18T20:00:00Z",
+  "status": "DISPATCHED",
+  "message": "[MAINTENANCE] SET-A1 in PANEL-A is SUSPECT: 2 spike(s) removed - possible instrument fault. Actions: 1) Exclude spike readings from velocity calculations and keep them for review 2) Raise a maintenance ticket for the instrumentation technician 3) Inspect cabling, power supply, data logger and mounting of the instrument 4) Compare with neighbouring instruments before drawing any geotechnical conclusion",
+  "message_source": "template",
+  "actions": [
+   "Exclude spike readings from velocity calculations and keep them for review",
+   "Raise a maintenance ticket for the instrumentation technician",
+   "Inspect cabling, power supply, data logger and mounting of the instrument",
+   "Compare with neighbouring instruments before drawing any geotechnical conclusion"
+  ],
+  "citations": [
+   "SENSOR_FAULT_PROCEDURE \u00a7Spikes and Outliers"
+  ],
+  "recipients": [
+   "instrumentation_technician",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": null,
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": "SET-A1"
+ },
+ {
+  "alert_id": "AL-91ae445ee664",
+  "kind": "RISK",
+  "zone_id": "PANEL-B",
+  "level": "RED",
+  "created_at": "2026-10-18T22:00:00Z",
+  "updated_at": "2026-10-19T00:00:00Z",
+  "status": "ESCALATED",
+  "message": "[RED] PANEL-B (Panel B - depillaring district) subsidence early warning. Risk score 85/100, confidence 100%. Evidence: MS-B1 (microseismic) 12.00 events/h -> ORANGE; SET-B1 (settlement) 1.58 /day -> YELLOW; CRK-B1 (crack) 0.59 /day -> YELLOW; PZ-B1 (piezometer) 18.97 /day -> YELLOW. Exposed: Coal rail siding (409 m), Basti-East settlement (743 m), Government school (773 m), Haul-road level crossing (784 m). Actions: 1) Evacuate all personnel from the affected zone and the exclusion radius immediately 2) Sound the zone siren and broadcast the evacuation message on the mine radio 3) Notify the mine manager, the district disaster management authority and the mines safety regulator 4) Close roads and rail siding that cross the exclusion radius 5) Account for every person at the muster point using the tag-board / attendance system 6) Do not allow re-entry until a written clearance is issued by the mine manager Ref: TARP_SUBSIDENCE \u00a7Level 3 Trigger - RED (Danger / Evacuate), EVACUATION_PROCEDURE \u00a7Evacuation Execution, EVACUATION_PROCEDURE \u00a7Community Evacuation, GROUND_CONTROL_INSPECTION \u00a7Micro-seismic Activity. Acknowledge in the control-room console (alert AL-91ae445ee664).",
+  "message_source": "template",
+  "actions": [
+   "Evacuate all personnel from the affected zone and the exclusion radius immediately",
+   "Sound the zone siren and broadcast the evacuation message on the mine radio",
+   "Notify the mine manager, the district disaster management authority and the mines safety regulator",
+   "Close roads and rail siding that cross the exclusion radius",
+   "Account for every person at the muster point using the tag-board / attendance system",
+   "Do not allow re-entry until a written clearance is issued by the mine manager",
+   "Sound sirens covering the affected zone and the exclusion radius",
+   "Broadcast \"Ground movement emergency - evacuate zone to muster point\" on all radio channels",
+   "Send SMS evacuation message to all personnel registered in the zone",
+   "Shut down and isolate electrical power and machinery in the affected zone where safe to do so"
+  ],
+  "citations": [
+   "TARP_SUBSIDENCE \u00a7Level 3 Trigger - RED (Danger / Evacuate)",
+   "EVACUATION_PROCEDURE \u00a7Evacuation Execution",
+   "EVACUATION_PROCEDURE \u00a7Community Evacuation",
+   "GROUND_CONTROL_INSPECTION \u00a7Micro-seismic Activity",
+   "GROUND_CONTROL_INSPECTION \u00a7Pore Pressure and Water"
+  ],
+  "recipients": [
+   "shift_supervisor",
+   "geotech_engineer",
+   "mine_manager",
+   "safety_officer",
+   "district_disaster_mgmt",
+   "mines_safety_regulator"
+  ],
+  "deliveries": [
+   {
+    "channel": "sms",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "shift_supervisor",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "safety_officer",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "safety_officer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "safety_officer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "district_disaster_mgmt",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "district_disaster_mgmt",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "district_disaster_mgmt",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "siren",
+    "recipient": "zone:PANEL-B",
+    "ok": true,
+    "attempts": 1,
+    "via": "siren",
+    "error": null
+   },
+   {
+    "channel": "radio",
+    "recipient": "zone:PANEL-B",
+    "ok": true,
+    "attempts": 1,
+    "via": "radio",
+    "error": null
+   },
+   {
+    "channel": "voice",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "voice",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mine_manager",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "voice",
+    "recipient": "mine_owner_agent",
+    "ok": true,
+    "attempts": 1,
+    "via": "voice",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mine_owner_agent",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mine_owner_agent",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "voice",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "voice",
+    "error": null
+   },
+   {
+    "channel": "sms",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "sms",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "mines_safety_regulator",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   }
+  ],
+  "assessment_id": "RA-80a59aa1fb16",
+  "ack_deadline": "2026-10-19T00:30:00Z",
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 2,
+  "sensor_id": null
+ },
+ {
+  "alert_id": "AL-67c4d4cfea03",
+  "kind": "MAINTENANCE",
+  "zone_id": "HAUL-ROAD",
+  "level": "YELLOW",
+  "created_at": "2026-10-19T13:00:00Z",
+  "updated_at": "2026-10-19T13:00:00Z",
+  "status": "DISPATCHED",
+  "message": "[MAINTENANCE] SET-H1 in HAUL-ROAD is STALE: last reading 2026-10-18T09:00:00+00:00. Actions: 1) Raise a maintenance ticket within one hour of the instrument going stale 2) Check gateway connectivity, logger battery and telemetry link 3) If the instrument covers an ORANGE or RED zone, deploy manual survey readings (total station / levelling) until restored 4) Record the outage period in the monitoring register",
+  "message_source": "template",
+  "actions": [
+   "Raise a maintenance ticket within one hour of the instrument going stale",
+   "Check gateway connectivity, logger battery and telemetry link",
+   "If the instrument covers an ORANGE or RED zone, deploy manual survey readings (total station / levelling) until restored",
+   "Record the outage period in the monitoring register"
+  ],
+  "citations": [
+   "SENSOR_FAULT_PROCEDURE \u00a7Instrument Not Reporting"
+  ],
+  "recipients": [
+   "instrumentation_technician",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": null,
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": "SET-H1"
+ },
+ {
+  "alert_id": "AL-b3533bb701f0",
+  "kind": "MAINTENANCE",
+  "zone_id": "PANEL-A",
+  "level": "YELLOW",
+  "created_at": "2026-10-19T20:00:00Z",
+  "updated_at": "2026-10-19T20:00:00Z",
+  "status": "DISPATCHED",
+  "message": "[MAINTENANCE] SET-A1 in PANEL-A is SUSPECT: 2 spike(s) removed - possible instrument fault. Actions: 1) Exclude spike readings from velocity calculations and keep them for review 2) Raise a maintenance ticket for the instrumentation technician 3) Inspect cabling, power supply, data logger and mounting of the instrument 4) Compare with neighbouring instruments before drawing any geotechnical conclusion",
+  "message_source": "template",
+  "actions": [
+   "Exclude spike readings from velocity calculations and keep them for review",
+   "Raise a maintenance ticket for the instrumentation technician",
+   "Inspect cabling, power supply, data logger and mounting of the instrument",
+   "Compare with neighbouring instruments before drawing any geotechnical conclusion"
+  ],
+  "citations": [
+   "SENSOR_FAULT_PROCEDURE \u00a7Spikes and Outliers"
+  ],
+  "recipients": [
+   "instrumentation_technician",
+   "geotech_engineer"
+  ],
+  "deliveries": [
+   {
+    "channel": "email",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "instrumentation_technician",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   },
+   {
+    "channel": "email",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "email",
+    "error": null
+   },
+   {
+    "channel": "dashboard",
+    "recipient": "geotech_engineer",
+    "ok": true,
+    "attempts": 1,
+    "via": "dashboard",
+    "error": null
+   }
+  ],
+  "assessment_id": null,
+  "ack_deadline": null,
+  "ack_by": null,
+  "ack_at": null,
+  "escalation_tier": 0,
+  "sensor_id": "SET-A1"
+ }
+]

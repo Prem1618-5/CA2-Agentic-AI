@@ -1,0 +1,10 @@
+[project]
+name = "mine-subsidence-agent"
+version = "1.0.0"
+description = "Mine-Subsidence Risk and Early-Warning multi-agent system (SIH 2026 - SIH26025)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+addopts = "-q"

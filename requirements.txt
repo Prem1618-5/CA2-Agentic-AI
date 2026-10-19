@@ -1,0 +1,8 @@
+fastapi==0.150.0
+uvicorn==0.54.0
+pydantic==2.13.5
+numpy==2.5.3
+PyJWT==2.15.0
+httpx==0.28.1
+# Optional: enables Claude alert narration and the tool-calling operator assistant.
+anthropic==1.15.0

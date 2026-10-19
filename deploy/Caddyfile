@@ -1,0 +1,11 @@
+# Replace with the control-room host name; Caddy obtains a TLS certificate automatically.
+mine-ews.example.org {
+    encode gzip
+    reverse_proxy agent:8000 {
+        header_up X-Forwarded-For {remote_host}
+    }
+    header {
+        Strict-Transport-Security "max-age=31536000; includeSubDomains"
+        -Server
+    }
+}

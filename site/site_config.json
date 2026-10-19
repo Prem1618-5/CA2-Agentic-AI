@@ -1,0 +1,39 @@
+{
+  "site_name": "Demo Opencast/Underground Coal Block (synthetic coordinates)",
+  "zones": [
+    {"zone_id": "PANEL-A", "name": "Panel A - active longwall",
+     "polygon": [[23.7415, 86.3955], [23.7415, 86.4045], [23.7485, 86.4045], [23.7485, 86.3955]]},
+    {"zone_id": "PANEL-B", "name": "Panel B - depillaring district",
+     "polygon": [[23.7415, 86.4105], [23.7415, 86.4195], [23.7485, 86.4195], [23.7485, 86.4105]]},
+    {"zone_id": "HAUL-ROAD", "name": "Main haul road corridor",
+     "polygon": [[23.7495, 86.3980], [23.7495, 86.4170], [23.7545, 86.4170], [23.7545, 86.3980]]}
+  ],
+  "sensors": [
+    {"sensor_id": "SET-A1", "type": "settlement",   "zone_id": "PANEL-A", "lat": 23.7450, "lon": 86.3990},
+    {"sensor_id": "SET-A2", "type": "settlement",   "zone_id": "PANEL-A", "lat": 23.7440, "lon": 86.4020},
+    {"sensor_id": "PZ-A1",  "type": "piezometer",   "zone_id": "PANEL-A", "lat": 23.7460, "lon": 86.4005},
+    {"sensor_id": "MS-A1",  "type": "microseismic", "zone_id": "PANEL-A", "lat": 23.7445, "lon": 86.4000},
+    {"sensor_id": "SET-B1", "type": "settlement",   "zone_id": "PANEL-B", "lat": 23.7450, "lon": 86.4160},
+    {"sensor_id": "SET-B2", "type": "settlement",   "zone_id": "PANEL-B", "lat": 23.7445, "lon": 86.4135},
+    {"sensor_id": "CRK-B1", "type": "crack",        "zone_id": "PANEL-B", "lat": 23.7455, "lon": 86.4170},
+    {"sensor_id": "PZ-B1",  "type": "piezometer",   "zone_id": "PANEL-B", "lat": 23.7440, "lon": 86.4155},
+    {"sensor_id": "MS-B1",  "type": "microseismic", "zone_id": "PANEL-B", "lat": 23.7452, "lon": 86.4150},
+    {"sensor_id": "TLT-B1", "type": "tilt",         "zone_id": "PANEL-B", "lat": 23.7460, "lon": 86.4165},
+    {"sensor_id": "SET-H1", "type": "settlement",   "zone_id": "HAUL-ROAD", "lat": 23.7520, "lon": 86.4050},
+    {"sensor_id": "SET-H2", "type": "settlement",   "zone_id": "HAUL-ROAD", "lat": 23.7520, "lon": 86.4120}
+  ],
+  "assets": [
+    {"asset_id": "VIL-E",  "name": "Basti-East settlement", "kind": "village",  "lat": 23.7450, "lon": 86.4230, "population": 1200},
+    {"asset_id": "RAIL-1", "name": "Coal rail siding",      "kind": "rail",     "lat": 23.7480, "lon": 86.4180, "population": 15},
+    {"asset_id": "SCH-1",  "name": "Government school",     "kind": "school",   "lat": 23.7400, "lon": 86.4210, "population": 350},
+    {"asset_id": "WSH-1",  "name": "Central workshop",      "kind": "industrial", "lat": 23.7455, "lon": 86.4010, "population": 60},
+    {"asset_id": "XING-1", "name": "Haul-road level crossing", "kind": "road", "lat": 23.7520, "lon": 86.4150, "population": 0}
+  ],
+  "thresholds": {
+    "settlement":   {"valid_min": -50,  "valid_max": 2000, "metric": "rate",  "yellow": 1.0, "orange": 3.0, "red": 6.0,  "noise_floor": 0.3},
+    "crack":        {"valid_min": -5,   "valid_max": 300,  "metric": "rate",  "yellow": 0.5, "orange": 1.5, "red": 3.0,  "noise_floor": 0.15},
+    "tilt":         {"valid_min": -100, "valid_max": 100,  "metric": "rate",  "yellow": 0.3, "orange": 0.8, "red": 1.5,  "noise_floor": 0.05, "absolute": true},
+    "piezometer":   {"valid_min": 0,    "valid_max": 3000, "metric": "rate",  "yellow": 15,  "orange": 40,  "red": 80,   "noise_floor": 2.0},
+    "microseismic": {"valid_min": 0,    "valid_max": 1000, "metric": "level", "yellow": 5,   "orange": 12,  "red": 25,   "noise_floor": 3.0}
+  }
+}

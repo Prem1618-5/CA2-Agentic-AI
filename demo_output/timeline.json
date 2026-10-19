@@ -1,0 +1,3026 @@
+[
+ {
+  "hour": 0,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 0,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 0,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 1,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 1,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 1,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 2,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 2,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 2,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 3,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 3,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 3,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 4,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 4,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 4,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 5,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 5,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 5,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 6,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 6,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 6,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 7,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 7,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 7,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 8,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 8,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 8,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 9,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 9,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 9,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 10,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 10,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 10,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 11,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 11,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 11,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 12,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 12,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 12,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 13,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 13,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 13,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 14,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 14,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 14,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 15,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 15,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 15,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 16,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 16,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 16,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 17,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 17,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 17,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 18,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 18,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 18,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 19,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 19,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 19,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 20,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 20,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 20,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 21,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 21,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 21,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 22,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 22,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 22,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 23,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 23,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 23,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 24,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 24,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 24,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 25,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 25,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 25,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 26,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 26,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 26,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 27,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 27,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 27,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 28,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 28,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 28,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 29,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 29,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 29,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 30,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 30,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 30,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 31,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 31,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 31,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 32,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 32,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 32,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 33,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 33,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 33,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 34,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 34,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 34,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 35,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 35,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 35,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 36,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 36,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 36,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 37,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 37,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 37,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 38,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 38,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 38,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 39,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 39,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 39,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 40,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 40,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 40,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 41,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 41,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 41,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 42,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 42,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 42,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 43,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 43,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 43,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 44,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 44,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 44,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 45,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 45,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 45,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 46,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 46,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 46,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 47,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 47,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 47,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 48,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 48,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 48,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 49,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 49,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 49,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 50,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 50,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 50,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 51,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 51,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 51,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 52,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 52,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 52,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 53,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 53,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 53,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 54,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 54,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 54,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 55,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 55,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 55,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 56,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 56,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 56,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 57,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 57,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 57,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 58,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 58,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 58,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 59,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 59,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 59,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 60,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 60,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 60,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 61,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 61,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 61,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 62,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 62,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 62,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 63,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 63,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 63,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 64,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 64,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 64,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 65,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 65,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 65,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 66,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 66,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 66,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 67,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 67,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 67,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 68,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 68,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 68,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 69,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 69,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 69,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 70,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 70,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 70,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 71,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 71,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 71,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 72,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 72,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 72,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 73,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 73,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 73,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 74,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 74,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 74,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 75,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 75,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 75,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 76,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 76,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 76,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 77,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 77,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 77,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 78,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 78,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 78,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 79,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 79,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 79,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 80,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 80,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 80,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 81,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 81,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 81,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 82,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 82,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 82,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 83,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 83,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 83,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 84,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 84,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 84,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 85,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 85,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 85,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 86,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 86,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 86,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 87,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 87,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 87,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 88,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 88,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 88,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 89,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 89,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 89,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 90,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 90,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 90,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 91,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 91,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 91,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 92,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 92,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 92,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 93,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 93,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 93,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 94,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 94,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 94,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 95,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 95,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 95,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 96,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 96,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 96,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 97,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 97,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 97,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 98,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 98,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 98,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 99,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 99,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 99,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 100,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 100,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 100,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 101,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 101,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 101,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 102,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 102,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 102,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 103,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 103,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 103,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 104,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 104,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 104,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 105,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 105,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 105,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 106,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 106,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 106,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 107,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 107,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 107,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 108,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 108,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 108,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 109,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 109,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 109,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 110,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 110,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 110,
+  "zone": "PANEL-B",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 111,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 111,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 111,
+  "zone": "PANEL-B",
+  "score": 30.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 112,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 112,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 112,
+  "zone": "PANEL-B",
+  "score": 30.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 113,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 113,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 113,
+  "zone": "PANEL-B",
+  "score": 50.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 114,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 114,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 114,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 115,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 115,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 115,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 116,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 116,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 116,
+  "zone": "PANEL-B",
+  "score": 55.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 117,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 117,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 117,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 118,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 118,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 118,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 119,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 119,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 119,
+  "zone": "PANEL-B",
+  "score": 55.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 120,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 120,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 120,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 121,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 121,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 121,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 122,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 122,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 122,
+  "zone": "PANEL-B",
+  "score": 55.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 123,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 123,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 123,
+  "zone": "PANEL-B",
+  "score": 55.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 124,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 124,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 124,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 125,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 125,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 125,
+  "zone": "PANEL-B",
+  "score": 35.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 126,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 126,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 126,
+  "zone": "PANEL-B",
+  "score": 40.0,
+  "level": "YELLOW"
+ },
+ {
+  "hour": 127,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 127,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 127,
+  "zone": "PANEL-B",
+  "score": 60.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 128,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 128,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 128,
+  "zone": "PANEL-B",
+  "score": 50.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 129,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 129,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 129,
+  "zone": "PANEL-B",
+  "score": 50.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 130,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 130,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 130,
+  "zone": "PANEL-B",
+  "score": 50.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 131,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 131,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 131,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 132,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 132,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 132,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 133,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 133,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 133,
+  "zone": "PANEL-B",
+  "score": 60.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 134,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 134,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 134,
+  "zone": "PANEL-B",
+  "score": 60.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 135,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 135,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 135,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 136,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 136,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 136,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 137,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 137,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 137,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 138,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 138,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 138,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 139,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 139,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 139,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 140,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 140,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 140,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 141,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 141,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 141,
+  "zone": "PANEL-B",
+  "score": 65.0,
+  "level": "ORANGE"
+ },
+ {
+  "hour": 142,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 142,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 142,
+  "zone": "PANEL-B",
+  "score": 85.0,
+  "level": "RED"
+ },
+ {
+  "hour": 143,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 143,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 143,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 144,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 144,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 144,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 145,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 145,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 145,
+  "zone": "PANEL-B",
+  "score": 85.0,
+  "level": "RED"
+ },
+ {
+  "hour": 146,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 146,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 146,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 147,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 147,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 147,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 148,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 148,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 148,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 149,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 149,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 149,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 150,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 150,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 150,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 151,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 151,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 151,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 152,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 152,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 152,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 153,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 153,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 153,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 154,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 154,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 154,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 155,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 155,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 155,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 156,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 156,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 156,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 157,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 157,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 157,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 158,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 158,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 158,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 159,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 159,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 159,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 160,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 160,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 160,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 161,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 161,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 161,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 162,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 162,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 162,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 163,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 163,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 163,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 164,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 164,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 164,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 165,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 165,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 165,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 166,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 166,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 166,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ },
+ {
+  "hour": 167,
+  "zone": "HAUL-ROAD",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 167,
+  "zone": "PANEL-A",
+  "score": 0.0,
+  "level": "GREEN"
+ },
+ {
+  "hour": 167,
+  "zone": "PANEL-B",
+  "score": 100.0,
+  "level": "RED"
+ }
+]
