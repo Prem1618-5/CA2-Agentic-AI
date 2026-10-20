@@ -46,6 +46,13 @@ python scripts/gateway_client.py --url http://127.0.0.1:8000 --key dev-device-ke
 The development demo users are `admin`, `operator`, `viewer` and `gateway`. Each one's password is `<name>-demo-pass`.
 When `MINE_ENV=production` is set, these users are disabled and the service refuses to start with any development secret.
 
+### Web console and demo controls
+
+`GET /` serves a browser console (login, zone risk dashboard and timeline, alerts with acknowledge, procedure search,
+operator assistant, admin panel). Set `MINE_DEMO_ENABLED=true` to expose the admin-only demo endpoints
+(`/admin/demo/advance`, `/admin/demo/reset`, `/admin/channels/sms/{up|down}`) that replay the synthetic 7-day scenario
+through the real pipeline so every feature can be exercised without hardware. See `TESTING_CHECKLIST.md`.
+
 ### Docker (production)
 
 ```bash

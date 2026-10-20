@@ -82,6 +82,15 @@ class TemporalMemory:
         with self._lock:
             return self._db.execute("SELECT 1").fetchone()[0] == 1
 
+    def reset_operational_data(self) -> dict:
+        """Delete readings, assessments and alerts (the audit log is kept). Used by the demo controls."""
+        with self._lock:
+            counts = {}
+            for table in ("readings", "assessments", "alerts"):
+                counts[table] = self._db.execute(f"SELECT COUNT(*) FROM {table}").fetchone()[0]
+                self._db.execute(f"DELETE FROM {table}")
+        return counts
+
     # -- readings -------------------------------------------------------
     def add_readings(self, readings: list[SensorReading], gateway_id: str) -> tuple[int, int]:
         """Idempotent insert. Returns (inserted, duplicates)."""

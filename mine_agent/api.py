@@ -6,13 +6,15 @@ from __future__ import annotations
 
 import time
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 from fastapi import Depends, FastAPI, Header, HTTPException, Query, Request
 from fastapi.middleware.cors import CORSMiddleware
-from fastapi.responses import JSONResponse, PlainTextResponse
+from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse
 from pydantic import BaseModel, ConfigDict, Field, ValidationError
 
 from .config import Settings
+from .demo import DemoController
 from .models import AlertStatus, ReadingBatch
 from .orchestrator import MineSystem
 from .security import AuthError, DeviceVerifier, Principal, RateLimiter, TokenService, UserStore
@@ -36,14 +38,26 @@ class SearchRequest(BaseModel):
     top_k: int = Field(3, ge=1, le=10)
 
 
+class AdvanceRequest(BaseModel):
+    model_config = ConfigDict(extra="forbid")
+    hours: int = Field(24, ge=1, le=168)
+
+
 class AskRequest(BaseModel):
     model_config = ConfigDict(extra="forbid")
     question: str = Field(min_length=3, max_length=1000)
 
 
+WEB_DIR = Path(__file__).resolve().parent / "web"
+WEB_FILES = {"app.js": "text/javascript", "app.css": "text/css"}
+UI_CSP = ("default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self' data:; "
+          "base-uri 'none'; form-action 'none'; frame-ancestors 'none'")
+
+
 def create_app(system: MineSystem | None = None, settings: Settings | None = None, *, ticker: bool = True) -> FastAPI:
     settings = settings or (system.settings if system else Settings.from_env())
     system = system or MineSystem(settings)
+    demo = DemoController(system)
     users = UserStore(settings)
     tokens = TokenService(settings)
     devices = DeviceVerifier(settings)
@@ -81,6 +95,8 @@ def create_app(system: MineSystem | None = None, settings: Settings | None = Non
             "X-Content-Type-Options": "nosniff", "X-Frame-Options": "DENY", "Referrer-Policy": "no-referrer",
             "Cache-Control": "no-store", "Content-Security-Policy": "default-src 'none'; frame-ancestors 'none'",
         })
+        if request.url.path == "/" or request.url.path.startswith("/ui/"):
+            response.headers["Content-Security-Policy"] = UI_CSP
         if settings.is_production:
             response.headers["Strict-Transport-Security"] = "max-age=31536000; includeSubDomains"
         route = request.scope.get("route")
@@ -106,6 +122,22 @@ def create_app(system: MineSystem | None = None, settings: Settings | None = Non
             p.require(permission)
             return p
         return dep
+
+    # ------------------------------------------------------------- web console
+    @app.api_route("/", methods=["GET", "HEAD"], include_in_schema=False)
+    async def console():
+        return FileResponse(WEB_DIR / "index.html", media_type="text/html")
+
+    @app.get("/ui/{name}", include_in_schema=False)
+    async def console_asset(name: str):
+        if name not in WEB_FILES:
+            raise HTTPException(404, "not found")
+        return FileResponse(WEB_DIR / name, media_type=WEB_FILES[name])
+
+    @app.get("/config", include_in_schema=False)
+    async def public_config():
+        return {"site": system.site.site_name, "demo_enabled": settings.demo_enabled,
+                "llm_enabled": system.narrator.enabled, "environment": settings.env}
 
     # ------------------------------------------------------------- public
     @app.get("/health")
@@ -228,5 +260,42 @@ def create_app(system: MineSystem | None = None, settings: Settings | None = Non
     @app.get("/admin/tool-calls")
     async def tool_calls(_: Principal = Depends(require("admin"))):
         return list(system.tools.audit)[-200:]
+
+    # ------------------------------------------------------ demo controls (admin)
+    def demo_guard() -> None:
+        if not settings.demo_enabled:
+            raise HTTPException(404, "demo controls are disabled (set MINE_DEMO_ENABLED=true)")
+
+    @app.get("/admin/demo/state")
+    async def demo_state(_: Principal = Depends(require("admin"))):
+        demo_guard()
+        return demo.state()
+
+    @app.post("/admin/demo/advance")
+    async def demo_advance(body: AdvanceRequest, p: Principal = Depends(require("admin"))):
+        demo_guard()
+        res = await demo.advance(body.hours)
+        system.memory.audit("demo.advance", p.subject, {"hours": body.hours, "cursor": res["batches_sent"]})
+        return res
+
+    @app.post("/admin/demo/reset")
+    async def demo_reset(p: Principal = Depends(require("admin"))):
+        demo_guard()
+        res = await demo.reset()
+        system.memory.audit("demo.reset.request", p.subject, {})
+        return res
+
+    @app.get("/admin/outbox")
+    async def outbox(limit: int = Query(100, ge=1, le=500), _: Principal = Depends(require("admin"))):
+        return [{"ts": m.ts, "channel": m.channel, "recipient": m.recipient, "message": m.message}
+                for m in system.dispatcher.outbox[-limit:]][::-1]
+
+    @app.post("/admin/channels/sms/{state}")
+    async def sms_toggle(state: str, p: Principal = Depends(require("admin"))):
+        if state not in {"down", "up"}:
+            raise HTTPException(404, "state must be 'down' or 'up'")
+        system.dispatcher.channels["sms"].forced_down = state == "down"
+        system.memory.audit("channel.sms", p.subject, {"state": state})
+        return {"sms": state}
 
     return app

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mine Subsidence Early-Warning Console</title>
+<link rel="stylesheet" href="/ui/app.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><span class="logo">&#9650;</span><div><b>Mine-Subsidence Early-Warning Console</b><small id="siteName">SIH26025 &middot; Group 16</small></div></div>
+  <div class="who hidden" id="whoBox"><span id="whoName"></span><span class="chip" id="whoRole"></span><button id="logoutBtn" class="ghost">Sign out</button></div>
+</header>
+
+<main>
+<section id="loginView" class="card narrow">
+  <h2>Sign in</h2>
+  <p class="muted">Roles: <b>admin</b> (everything), <b>operator</b> (read, acknowledge, ask assistant), <b>viewer</b> (read only). Credentials are in <code>TESTING_CHECKLIST.md</code>.</p>
+  <form id="loginForm" autocomplete="off">
+    <label>Username<input id="u" required maxlength="64" autocapitalize="none"></label>
+    <label>Password<input id="p" type="password" required maxlength="256"></label>
+    <button type="submit">Sign in</button>
+    <div id="loginMsg" class="msg" role="alert"></div>
+  </form>
+  <p class="muted small">Health probes: <a href="/health">/health</a> &middot; <a href="/ready">/ready</a></p>
+</section>
+
+<section id="appView" class="hidden">
+  <nav class="tabs" id="tabs">
+    <button data-tab="dash" class="active">Risk dashboard</button>
+    <button data-tab="alerts">Alerts</button>
+    <button data-tab="procs">Procedures (RAG)</button>
+    <button data-tab="ask" data-perm="ask">Assistant</button>
+    <button data-tab="admin" data-perm="admin">Admin &amp; demo</button>
+  </nav>
+
+  <div id="tab-dash" class="tab">
+    <div class="row between"><h2>Zone risk</h2><div><span class="muted small" id="refreshInfo"></span> <button id="refreshBtn" class="ghost">Refresh</button></div></div>
+    <div id="zones" class="grid"></div>
+    <div class="card"><h3>Risk score timeline</h3><div id="chart"></div><div id="legend" class="legend"></div></div>
+    <div class="card"><h3>Instrument health</h3><div id="sensors" class="scroll"></div></div>
+  </div>
+
+  <div id="tab-alerts" class="tab hidden">
+    <div class="row between"><h2>Alerts</h2>
+      <select id="alertFilter"><option value="">All statuses</option><option>PENDING_ACK</option><option>ESCALATED</option><option>ACKNOWLEDGED</option><option>DISPATCHED</option><option>RESOLVED</option><option>SUPERSEDED</option></select></div>
+    <div id="alerts"></div>
+  </div>
+
+  <div id="tab-procs" class="tab hidden">
+    <h2>Emergency procedure search</h2>
+    <form id="procForm" class="row">
+      <input id="procQ" placeholder="e.g. evacuation of haul road, sensor fault, ground cracks" required minlength="3" maxlength="300">
+      <select id="procLevel"><option value="">Any level</option><option>GREEN</option><option>YELLOW</option><option>ORANGE</option><option>RED</option><option>MAINT</option></select>
+      <button type="submit">Search</button>
+    </form>
+    <div id="procResults"></div>
+  </div>
+
+  <div id="tab-ask" class="tab hidden">
+    <h2>Operator assistant</h2>
+    <p class="muted">Answers use read-only tools (zone status, procedures, sensor health, recent alerts). The mode label shows whether Claude or the rule-based fallback answered.</p>
+    <form id="askForm" class="row"><input id="askQ" placeholder="What is the risk in Panel B and what should I do?" required minlength="3" maxlength="1000"><button type="submit">Ask</button></form>
+    <div class="chips" id="askExamples"></div>
+    <div id="askResult"></div>
+  </div>
+
+  <div id="tab-admin" class="tab hidden">
+    <h2>Demo controls</h2>
+    <div class="card">
+      <p class="muted">Replays the synthetic 7-day scenario through the real pipeline. Panel B develops accelerating subsidence from day 4 (hour 96); Panel A has instrument spikes (a fault that must not trigger an evacuation); the haul-road sensor SET-H1 goes silent after hour 130.</p>
+      <div class="row wrap">
+        <button data-adv="72">Advance 72 h (quiet phase)</button>
+        <button data-adv="24">+24 h</button>
+        <button data-adv="6">+6 h</button>
+        <button data-adv="168">Play full week</button>
+        <button id="resetBtn" class="danger">Reset data</button>
+      </div>
+      <div id="demoState" class="muted"></div>
+      <div id="demoMsg" class="msg"></div>
+    </div>
+    <div class="card">
+      <h3>Notification channel fail-over</h3>
+      <p class="muted">Take the SMS gateway down, then advance the scenario to raise a new alert: SMS deliveries should show <code>via: voice</code> (fail-over).</p>
+      <div class="row wrap"><button id="smsDown">SMS gateway DOWN</button><button id="smsUp" class="ghost">SMS gateway UP</button><span id="smsMsg" class="muted"></span></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>System status</h3><pre id="status" class="pre"></pre></div>
+      <div class="card"><h3>Notification outbox</h3><div id="outbox" class="scroll"></div></div>
+    </div>
+    <div class="grid2">
+      <div class="card"><h3>Audit log (latest)</h3><div id="audit" class="scroll"></div></div>
+      <div class="card"><h3>Tool calls (agents &amp; assistant)</h3><div id="toolcalls" class="scroll"></div></div>
+    </div>
+    <div class="card"><div class="row between"><h3>Dead-letter queue</h3><button id="dlqReplay" class="ghost">Replay</button></div><div id="dlq"></div></div>
+    <div class="card"><h3>Prometheus metrics</h3><pre id="metrics" class="pre tall"></pre></div>
+  </div>
+</section>
+</main>
+<div id="toast" class="toast hidden" role="status"></div>
+<script src="/ui/app.js"></script>
+</body>
+</html>

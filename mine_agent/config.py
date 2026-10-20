@@ -74,6 +74,9 @@ class Settings:
     webhook_secret: str = ""
     sms_failure_rate: float = 0.0  # simulation knob to demonstrate fail-over
 
+    # --- demo / web console ------------------------------------------------
+    demo_enabled: bool = False  # admin-only endpoints that replay the synthetic scenario
+
     @property
     def is_production(self) -> bool:
         return self.env.lower() in {"prod", "production"}
@@ -100,6 +103,7 @@ class Settings:
             webhook_url=_env("MINE_WEBHOOK_URL", ""),
             webhook_secret=_env("MINE_WEBHOOK_SECRET", ""),
             sms_failure_rate=float(_env("MINE_SMS_FAILURE_RATE", "0")),
+            demo_enabled=_env("MINE_DEMO_ENABLED", "false").lower() in {"1", "true", "yes"},
         )
         values.update(overrides)
         return cls(**values)
