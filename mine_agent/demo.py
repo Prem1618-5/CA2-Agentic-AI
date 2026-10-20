@@ -45,13 +45,17 @@ class DemoController:
                 self._build()
             sent = rejected = 0
             end = min(self.cursor + hours, len(self._batches))
-            for batch in self._batches[self.cursor:end]:
-                ts = max(r.ts for r in batch.readings)
-                res = await self.system.ingest(batch, "demo:controller", now=ts + timedelta(minutes=1))
-                await self.system.tick(ts)
-                await self.system.bus.drain()
-                sent += res.accepted
-                rejected += len(res.rejected)
+            self.system.replaying = True
+            try:
+                for batch in self._batches[self.cursor:end]:
+                    ts = max(r.ts for r in batch.readings)
+                    res = await self.system.ingest(batch, "demo:controller", now=ts + timedelta(minutes=1))
+                    await self.system.tick(ts)
+                    await self.system.bus.drain()
+                    sent += res.accepted
+                    rejected += len(res.rejected)
+            finally:
+                self.system.replaying = False
             advanced = end - self.cursor
             self.cursor = end
             return {"advanced_hours": advanced, "readings_accepted": sent, "readings_rejected": rejected,

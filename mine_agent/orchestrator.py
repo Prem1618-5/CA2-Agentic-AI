@@ -52,6 +52,7 @@ class MineSystem:
                                                  dispatcher=self.dispatcher, **common)
         self.agents = [self.sensor_agent, self.risk_agent, self.alert_agent]
         self._ticker: asyncio.Task | None = None
+        self.replaying = False  # demo replay in progress: the wall-clock watchdog tick is skipped
         self.started_at = utcnow()
 
     # ------------------------------------------------------------ lifecycle
@@ -76,6 +77,8 @@ class MineSystem:
     async def _tick_loop(self) -> None:
         while True:
             await asyncio.sleep(self.settings.tick_interval_s)
+            if self.replaying:
+                continue
             try:
                 await self.tick(utcnow())
             except Exception:
