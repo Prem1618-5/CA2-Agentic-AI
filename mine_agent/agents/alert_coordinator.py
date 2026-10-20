@@ -58,6 +58,7 @@ class AlertCoordinatorAgent(BaseAgent):
         self.rag = rag
         self.narrator = narrator
         self.dispatcher = dispatcher
+        self.hold_escalations = False  # set by the demo replay so simulated hours do not burn escalation tiers
         self.bus.subscribe("risk.assessed", self.on_risk, self.name)
         self.bus.subscribe("sensor.fault", self.on_fault, f"{self.name}.maintenance")
         self.bus.subscribe("system.tick", self.on_tick, f"{self.name}.escalation")
@@ -112,6 +113,9 @@ class AlertCoordinatorAgent(BaseAgent):
         await self.emit(event, "alert.dispatched", _summary(alert))
 
     async def on_tick(self, event: Event) -> None:
+        if self.hold_escalations:
+            self.beat()
+            return
         await self.check_escalations(datetime.fromisoformat(event.payload["now"]), event)
         self.beat()
 

@@ -46,6 +46,7 @@ class DemoController:
             sent = rejected = 0
             end = min(self.cursor + hours, len(self._batches))
             self.system.replaying = True
+            self.system.alert_agent.hold_escalations = True
             try:
                 for batch in self._batches[self.cursor:end]:
                     ts = max(r.ts for r in batch.readings)
@@ -55,11 +56,21 @@ class DemoController:
                     sent += res.accepted
                     rejected += len(res.rejected)
             finally:
+                self.system.alert_agent.hold_escalations = False
                 self.system.replaying = False
+                self._rearm_deadlines()
             advanced = end - self.cursor
             self.cursor = end
             return {"advanced_hours": advanced, "readings_accepted": sent, "readings_rejected": rejected,
                     **self.state()}
+
+    def _rearm_deadlines(self) -> None:
+        """Replayed alerts were raised in scenario time; give un-acknowledged ones a fresh wall-clock deadline so a
+        tester has a full acknowledgement window (and then sees real escalation) after the replay ends."""
+        now = utcnow()
+        for alert in self.system.memory.open_alerts():
+            alert.ack_deadline = now + timedelta(minutes=self.system.settings.ack_timeout_minutes)
+            self.system.memory.save_alert(alert)
 
     async def reset(self) -> dict:
         async with self._lock:

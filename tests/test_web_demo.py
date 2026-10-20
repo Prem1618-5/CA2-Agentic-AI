@@ -67,3 +67,14 @@ def test_sms_failover_toggle(demo_client):
     vias = {d["via"] for a in demo_client.get("/alerts", headers=admin).json() for d in a["deliveries"] if d["channel"] == "sms"}
     assert vias and "sms" not in vias  # every SMS delivery failed over
     assert demo_client.post("/admin/channels/sms/sideways", headers=admin).status_code == 404
+
+
+def test_replay_leaves_red_alert_pending_with_fresh_deadline(demo_client):
+    admin = login(demo_client, "admin")
+    demo_client.post("/admin/demo/advance", headers=admin, json={"hours": 168})
+    red = next(a for a in demo_client.get("/alerts", headers=admin).json() if a["kind"] == "RISK" and a["level"] == "RED")
+    assert red["status"] == "PENDING_ACK" and red["escalation_tier"] == 0
+    from datetime import datetime, timezone
+    assert datetime.fromisoformat(red["ack_deadline"]) > datetime.now(timezone.utc)
+    ok = demo_client.post(f"/alerts/{red['alert_id']}/ack", headers=login(demo_client, "operator"), json={})
+    assert ok.json()["status"] == "ACKNOWLEDGED"
