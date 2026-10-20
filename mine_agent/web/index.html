@@ -3,86 +3,96 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff">
 <title>Mine Subsidence Early-Warning Console</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 4 29 24H3z' fill='%23e8710a'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="/ui/app.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <header class="top">
-  <div class="brand"><span class="logo">&#9650;</span><div><b>Mine-Subsidence Early-Warning Console</b><small id="siteName">SIH26025 &middot; Group 16</small></div></div>
-  <div class="who hidden" id="whoBox"><span id="whoName"></span><span class="chip" id="whoRole"></span><button id="logoutBtn" class="ghost">Sign out</button></div>
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path class="peak" d="M16 3.5 28.5 21H3.5z"/><path class="strata" d="M3 25.5h26M7 29h18"/></svg>
+    <div><b>Mine-Subsidence Early-Warning Console</b><small id="siteName">SIH26025 &middot; Group 16</small></div>
+  </div>
+  <div class="who hidden" id="whoBox"><span><span id="whoName"></span> <span class="chip" id="whoRole"></span></span><button id="logoutBtn" class="ghost" type="button">Sign out</button></div>
 </header>
 
-<main>
-<section id="loginView" class="card narrow">
-  <h2>Sign in</h2>
-  <p class="muted">Roles: <b>admin</b> (everything), <b>operator</b> (read, acknowledge, ask assistant), <b>viewer</b> (read only). Credentials are in <code>TESTING_CHECKLIST.md</code>.</p>
-  <form id="loginForm" autocomplete="off">
-    <label>Username<input id="u" required maxlength="64" autocapitalize="none"></label>
-    <label>Password<input id="p" type="password" required maxlength="256"></label>
-    <button type="submit">Sign in</button>
+<main id="main">
+<section id="loginView" class="card narrow" aria-labelledby="loginTitle">
+  <h2 id="loginTitle">Sign in</h2>
+  <p class="muted small">Roles: <b>admin</b> (everything), <b>operator</b> (read, acknowledge, ask assistant), <b>viewer</b> (read only). Demo credentials are listed in the <code>README</code>.</p>
+  <form id="loginForm">
+    <label>Username<input id="u" name="username" required maxlength="64" autocapitalize="none" autocomplete="username" spellcheck="false"></label>
+    <label>Password<input id="p" name="password" type="password" required maxlength="256" autocomplete="current-password"></label>
+    <button type="submit" id="loginBtn">Sign in</button>
     <div id="loginMsg" class="msg" role="alert"></div>
   </form>
   <p class="muted small">Health probes: <a href="/health">/health</a> &middot; <a href="/ready">/ready</a></p>
 </section>
 
 <section id="appView" class="hidden">
-  <nav class="tabs" id="tabs">
-    <button data-tab="dash" class="active">Risk dashboard</button>
-    <button data-tab="alerts">Alerts</button>
-    <button data-tab="procs">Procedures (RAG)</button>
-    <button data-tab="ask" data-perm="ask">Assistant</button>
-    <button data-tab="admin" data-perm="admin">Admin &amp; demo</button>
+  <nav class="tabs" id="tabs" role="tablist" aria-label="Console sections">
+    <button type="button" role="tab" id="t-dash" aria-controls="tab-dash" data-tab="dash" class="active" aria-selected="true">Risk dashboard</button>
+    <button type="button" role="tab" id="t-alerts" aria-controls="tab-alerts" data-tab="alerts" aria-selected="false" tabindex="-1">Alerts<span class="count hidden" id="alertCount" aria-label="open alerts"></span></button>
+    <button type="button" role="tab" id="t-procs" aria-controls="tab-procs" data-tab="procs" aria-selected="false" tabindex="-1">Procedures (RAG)</button>
+    <button type="button" role="tab" id="t-ask" aria-controls="tab-ask" data-tab="ask" data-perm="ask" aria-selected="false" tabindex="-1">Assistant</button>
+    <button type="button" role="tab" id="t-admin" aria-controls="tab-admin" data-tab="admin" data-perm="admin" aria-selected="false" tabindex="-1">Admin &amp; demo</button>
   </nav>
 
-  <div id="tab-dash" class="tab">
-    <div class="row between"><h2>Zone risk</h2><div><span class="muted small" id="refreshInfo"></span> <button id="refreshBtn" class="ghost">Refresh</button></div></div>
-    <div id="zones" class="grid"></div>
-    <div class="card"><h3>Risk score timeline</h3><div id="chart"></div><div id="legend" class="legend"></div></div>
+  <div id="tab-dash" class="tab" role="tabpanel" aria-labelledby="t-dash">
+    <div class="row between wrap"><h2>Zone risk</h2><div class="row"><span class="muted small" id="refreshInfo" aria-live="polite"></span><button id="refreshBtn" class="ghost" type="button">Refresh</button></div></div>
+    <div id="statusLine"></div>
+    <div id="zones" class="grid" aria-live="polite"></div>
+    <div class="card"><h3>Risk score timeline</h3><div class="chartwrap"><div id="chart"></div></div><div id="legend" class="legend"></div></div>
     <div class="card"><h3>Instrument health</h3><div id="sensors" class="scroll"></div></div>
   </div>
 
-  <div id="tab-alerts" class="tab hidden">
-    <div class="row between"><h2>Alerts</h2>
-      <select id="alertFilter"><option value="">All statuses</option><option>PENDING_ACK</option><option>ESCALATED</option><option>ACKNOWLEDGED</option><option>DISPATCHED</option><option>RESOLVED</option><option>SUPERSEDED</option></select></div>
+  <div id="tab-alerts" class="tab hidden" role="tabpanel" aria-labelledby="t-alerts">
+    <div class="row between wrap"><h2>Alerts</h2>
+      <div class="row"><span class="muted small" id="alertSummary" aria-live="polite"></span>
+      <select id="alertFilter" aria-label="Filter alerts by status"><option value="">All statuses</option><option>PENDING_ACK</option><option>ESCALATED</option><option>ACKNOWLEDGED</option><option>DISPATCHED</option><option>RESOLVED</option><option>SUPERSEDED</option></select></div></div>
     <div id="alerts"></div>
   </div>
 
-  <div id="tab-procs" class="tab hidden">
+  <div id="tab-procs" class="tab hidden" role="tabpanel" aria-labelledby="t-procs">
     <h2>Emergency procedure search</h2>
     <form id="procForm" class="row">
-      <input id="procQ" placeholder="e.g. evacuation of haul road, sensor fault, ground cracks" required minlength="3" maxlength="300">
-      <select id="procLevel"><option value="">Any level</option><option>GREEN</option><option>YELLOW</option><option>ORANGE</option><option>RED</option><option>MAINT</option></select>
-      <button type="submit">Search</button>
+      <input id="procQ" aria-label="Search procedures" placeholder="e.g. evacuation of haul road, sensor fault, ground cracks" required minlength="3" maxlength="300">
+      <select id="procLevel" aria-label="Alert level"><option value="">Any level</option><option>GREEN</option><option>YELLOW</option><option>ORANGE</option><option>RED</option><option>MAINT</option></select>
+      <button type="submit" id="procBtn">Search</button>
     </form>
-    <div id="procResults"></div>
+    <div class="chips" id="procExamples"></div>
+    <div id="procResults" aria-live="polite"></div>
   </div>
 
-  <div id="tab-ask" class="tab hidden">
+  <div id="tab-ask" class="tab hidden" role="tabpanel" aria-labelledby="t-ask">
     <h2>Operator assistant</h2>
-    <p class="muted">Answers use read-only tools (zone status, procedures, sensor health, recent alerts). The mode label shows whether Claude or the rule-based fallback answered.</p>
-    <form id="askForm" class="row"><input id="askQ" placeholder="What is the risk in Panel B and what should I do?" required minlength="3" maxlength="1000"><button type="submit">Ask</button></form>
+    <p class="muted lead">Answers use read-only tools (zone status, procedures, sensor health, recent alerts). The mode label shows whether Claude or the rule-based fallback answered.</p>
+    <form id="askForm" class="row"><input id="askQ" aria-label="Question for the assistant" placeholder="What is the risk in Panel B and what should I do?" required minlength="3" maxlength="1000"><button type="submit" id="askBtn">Ask</button></form>
     <div class="chips" id="askExamples"></div>
-    <div id="askResult"></div>
+    <div id="askResult" aria-live="polite"></div>
   </div>
 
-  <div id="tab-admin" class="tab hidden">
+  <div id="tab-admin" class="tab hidden" role="tabpanel" aria-labelledby="t-admin">
     <h2>Demo controls</h2>
     <div class="card">
-      <p class="muted">Replays the synthetic 7-day scenario through the real pipeline. Panel B develops accelerating subsidence from day 4 (hour 96); Panel A has instrument spikes (a fault that must not trigger an evacuation); the haul-road sensor SET-H1 goes silent after hour 130.</p>
+      <p class="muted lead">Replays the synthetic 7-day scenario through the real pipeline. Panel B develops accelerating subsidence from day 4 (hour 96); Panel A has instrument spikes (a fault that must not trigger an evacuation); the haul-road sensor SET-H1 goes silent after hour 130.</p>
       <div class="row wrap">
-        <button data-adv="72">Advance 72 h (quiet phase)</button>
-        <button data-adv="24">+24 h</button>
-        <button data-adv="6">+6 h</button>
-        <button data-adv="168">Play full week</button>
-        <button id="resetBtn" class="danger">Reset data</button>
+        <button class="secondary" type="button" data-adv="72">Advance 72 h (quiet phase)</button>
+        <button class="secondary" type="button" data-adv="24">+24 h</button>
+        <button class="secondary" type="button" data-adv="6">+6 h</button>
+        <button type="button" data-adv="168">Play full week</button>
+        <button id="resetBtn" class="danger" type="button">Reset data</button>
       </div>
-      <div id="demoState" class="muted"></div>
-      <div id="demoMsg" class="msg"></div>
+      <div id="demoState" class="muted small demostate"></div>
+      <div id="demoMsg" class="msg" role="status"></div>
     </div>
     <div class="card">
       <h3>Notification channel fail-over</h3>
-      <p class="muted">Take the SMS gateway down, then advance the scenario to raise a new alert: SMS deliveries should show <code>via: voice</code> (fail-over).</p>
-      <div class="row wrap"><button id="smsDown">SMS gateway DOWN</button><button id="smsUp" class="ghost">SMS gateway UP</button><span id="smsMsg" class="muted"></span></div>
+      <p class="muted lead">Take the SMS gateway down, then advance the scenario to raise a new alert: SMS deliveries should show <code>via: voice</code> (fail-over).</p>
+      <div class="row wrap"><button id="smsDown" class="secondary" type="button">SMS gateway DOWN</button><button id="smsUp" class="secondary" type="button">SMS gateway UP</button><span id="smsMsg" class="muted" role="status"></span></div>
     </div>
     <div class="grid2">
       <div class="card"><h3>System status</h3><pre id="status" class="pre"></pre></div>
@@ -92,12 +102,12 @@
       <div class="card"><h3>Audit log (latest)</h3><div id="audit" class="scroll"></div></div>
       <div class="card"><h3>Tool calls (agents &amp; assistant)</h3><div id="toolcalls" class="scroll"></div></div>
     </div>
-    <div class="card"><div class="row between"><h3>Dead-letter queue</h3><button id="dlqReplay" class="ghost">Replay</button></div><div id="dlq"></div></div>
+    <div class="card"><div class="row between"><h3>Dead-letter queue</h3><button id="dlqReplay" class="ghost" type="button">Replay</button></div><div id="dlq" class="tablewrap"></div></div>
     <div class="card"><h3>Prometheus metrics</h3><pre id="metrics" class="pre tall"></pre></div>
   </div>
 </section>
 </main>
-<div id="toast" class="toast hidden" role="status"></div>
+<div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
 <script src="/ui/app.js"></script>
 </body>
 </html>

@@ -51,7 +51,7 @@ When `MINE_ENV=production` is set, these users are disabled and the service refu
 `GET /` serves a browser console (login, zone risk dashboard and timeline, alerts with acknowledge, procedure search,
 operator assistant, admin panel). Set `MINE_DEMO_ENABLED=true` to expose the admin-only demo endpoints
 (`/admin/demo/advance`, `/admin/demo/reset`, `/admin/channels/sms/{up|down}`) that replay the synthetic 7-day scenario
-through the real pipeline so every feature can be exercised without hardware. See `TESTING_CHECKLIST.md`.
+through the real pipeline so every feature can be exercised without hardware. Demo users and passwords are listed above.
 
 ### Docker (production)
 
